@@ -1,0 +1,20 @@
+{
+  "Group": "Nxkoo",
+  "Name": "HytaleProject",
+  "Version": "1.0",
+  "Description": "A mod by NykooX",
+  "Authors": [
+    {
+      "Name": "NykooX"
+    }
+  ],
+  "Website": "${website}",
+  "ServerVersion": "*",
+  "Dependencies": {
+    "Hytale:EntityModule": "*"
+  },
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "${entry_point}",
+  "IncludesAssetPack": true
+}
